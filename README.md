@@ -2,7 +2,7 @@
 
 **大肥龙 · 大肥鱼 · MT**
 
-[English](README.en.md) · [署名与来源](CREDITS.md) · [版本记录](CHANGELOG.md) · [MIT 许可](LICENSE)
+[English](README.en.md) · [署名与来源](CREDITS.md) · [版本记录](CHANGELOG.md) · [自动测试](https://github.com/MT-IS-REAL/dragon-vision/actions/workflows/check.yml) · [MIT 许可](LICENSE)
 
 **给 AI 看刚才闪过的画面。** 在浏览器里选一个窗口或标签页，Dragon Vision 在本机保留近期关键帧。AI 客户端可以通过 MCP 取当前画面、等待变化，或把几个时刻拼成一张图回看。
 

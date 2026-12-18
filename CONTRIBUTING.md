@@ -10,7 +10,7 @@
 4. 需要浏览器时按[验收说明](docs/testing.md)运行合成测试。原生权限由本人选择，报告中只放版本、匿名步骤和统计量。
 5. 提交前检查文件差异、署名与来源。不要包含个人路径、配置、真实画面、密钥、服务链接或未授权素材。
 
-仓库内的 `.github/check.yml.example` 是未启用的检查模板。提交改动时请提供本地检查结果。
+推送代码或提交、更新拉取请求时，[GitHub Actions](https://github.com/MT-IS-REAL/dragon-vision/actions/workflows/check.yml) 会在 Windows（Node.js 22.13.0 和 24.x）和 Ubuntu（Node.js 24.x）上运行第 3 步的两项检查。提交改动时请附上本地测试结果。浏览器选窗和版本发布仍由维护者手动完成。
 
 ## 维护者发布前复核
 
@@ -22,4 +22,6 @@
 
 Use synthetic scenes or an empty project. Describe expected behavior, observed behavior and a minimal reproduction. Keep unrelated changes separate. Run `npm test` and `node test/check-release.mjs` first. For viewer changes run the optional browser suite and check both languages, narrow screens and the stopped state. Report misses as well as hits.
 
-Do not include private data, real screenshots or third-party material without permission. Follow [security reporting](SECURITY.md) for sensitive issues. Check the [MIT license](LICENSE) before contributing. Include local test results. The CI example is inactive and has no publishing step.
+Do not include private data, real screenshots or third-party material without permission. Follow [security reporting](SECURITY.md) for sensitive issues. Check the [MIT license](LICENSE) before contributing. Include local test results.
+
+[GitHub Actions](https://github.com/MT-IS-REAL/dragon-vision/actions/workflows/check.yml) runs the two core checks on pushes and pull requests using Windows (Node.js 22.13.0 and 24.x) and Ubuntu (Node.js 24.x). Maintainers still check the browser window picker and publish releases manually.

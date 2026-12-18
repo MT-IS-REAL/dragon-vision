@@ -14,7 +14,7 @@
 
 可选的浏览器测试使用 [Playwright](https://github.com/microsoft/playwright) 和 [jpeg-js](https://github.com/jpeg-js/jpeg-js)。压缩包不含这些依赖或浏览器。文档中的截图来自合成测试画布。
 
-可选的自动检查模板使用 GitHub 维护的 [checkout](https://github.com/actions/checkout/commit/3d3c42e5aac5ba805825da76410c181273ba90b1) 和 [setup-node](https://github.com/actions/setup-node/commit/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)，按 [GitHub 建议](https://docs.github.com/en/actions/reference/security/secure-use)固定到完整提交。模板没有发布步骤，解压运行工具时不需要这些服务。
+[自动测试](https://github.com/MT-IS-REAL/dragon-vision/actions/workflows/check.yml)使用 GitHub 维护的 [checkout](https://github.com/actions/checkout/commit/3d3c42e5aac5ba805825da76410c181273ba90b1) 和 [setup-node](https://github.com/actions/setup-node/commit/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)，按 [GitHub 建议](https://docs.github.com/en/actions/reference/security/secure-use)固定到完整提交。工作流仅读取仓库并运行检查，没有发布步骤。解压运行工具时不需要这些服务。
 
 ## 许可和发行
 

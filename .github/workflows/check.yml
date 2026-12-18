@@ -1,5 +1,4 @@
-# Optional template for .github/workflows/check.yml. This copy is inactive.
-name: Local tool checks
+name: Dragon Vision tests
 
 on:
   push:
@@ -10,6 +9,7 @@ permissions:
 
 jobs:
   test:
+    name: ${{ matrix.os }} · Node ${{ matrix.node }}
     strategy:
       fail-fast: false
       matrix:

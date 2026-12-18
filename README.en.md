@@ -2,7 +2,7 @@
 
 **大肥龙 · 大肥鱼 · MT**
 
-[中文](README.md) · [Credits](CREDITS.md) · [Changes](CHANGELOG.md) · [MIT license](LICENSE)
+[中文](README.md) · [Credits](CREDITS.md) · [Changes](CHANGELOG.md) · [Automated tests](https://github.com/MT-IS-REAL/dragon-vision/actions/workflows/check.yml) · [MIT license](LICENSE)
 
 Catch a warning that disappears before the next screenshot. A user selects a single browser tab or window. A local stdio MCP server gives an AI client a current image, a wait for change, or a contact sheet of recent changes.
 
