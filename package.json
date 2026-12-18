@@ -1,0 +1,40 @@
+{
+  "name": "dragon-vision-mcp",
+  "version": "0.1.0-beta.1",
+  "private": true,
+  "contributors": ["大肥龙", "大肥鱼", "MT"],
+  "license": "MIT",
+  "description": "User-selected window keyframes for local MCP hosts",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "dragon-vision": "./src/vision-mcp.mjs"
+  },
+  "files": [
+    "src",
+    "setup",
+    "*.cmd",
+    "docs",
+    "LICENSE",
+    "test",
+    "README.en.md",
+    "CREDITS.md",
+    "SECURITY.md",
+    "PRIVACY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "examples"
+  ],
+  "scripts": {
+    "start": "node src/vision-mcp.mjs",
+    "test": "node --test test/frames.test.mjs test/mcp.test.mjs test/setup.test.mjs test/motion.test.mjs",
+    "test:browser": "node test/browser.mjs",
+    "test:soak": "node test/soak.mjs"
+  },
+  "devDependencies": {
+    "jpeg-js": "0.4.4",
+    "playwright": "1.62.1"
+  }
+}
